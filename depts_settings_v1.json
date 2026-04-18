@@ -1,0 +1,38 @@
+{
+    "الموارد البشرية": {
+        "calc_late": true,
+        "calc_overtime": true
+    },
+    "الحسابات": {
+        "calc_late": true,
+        "calc_overtime": true
+    },
+    "المدراء": {
+        "calc_late": true,
+        "calc_overtime": true
+    },
+    "الوكالات": {
+        "calc_late": true,
+        "calc_overtime": true
+    },
+    "المبيعات": {
+        "calc_late": true,
+        "calc_overtime": true
+    },
+    "المشتريات": {
+        "calc_late": true,
+        "calc_overtime": true
+    },
+    "خدمة العملاء": {
+        "calc_late": true,
+        "calc_overtime": true
+    },
+    "المستودع": {
+        "calc_late": true,
+        "calc_overtime": true
+    },
+    "إشراقية": {
+        "calc_late": true,
+        "calc_overtime": true
+    }
+}
